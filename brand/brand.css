@@ -1,0 +1,21 @@
+/* Independently prepared Webzprout brand references. Optional starter tokens only.
+   Keep the fonts folder and its OFL license together if you use these faces. */
+@font-face { font-family: Poppins; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/Poppins-400.woff2") format("woff2"); }
+@font-face { font-family: Poppins; font-style: normal; font-weight: 500; font-display: swap; src: url("fonts/Poppins-500.woff2") format("woff2"); }
+@font-face { font-family: Poppins; font-style: normal; font-weight: 600; font-display: swap; src: url("fonts/Poppins-600.woff2") format("woff2"); }
+@font-face { font-family: Poppins; font-style: normal; font-weight: 700; font-display: swap; src: url("fonts/Poppins-700.woff2") format("woff2"); }
+:root {
+  --wz-green-on-light: #6F9B78;
+  --wz-green-on-dark: #8BB892;
+  --wz-slate: #34465D;
+  --wz-gold: #D6A84B;
+  --wz-rose: #BD6675;
+  --wz-red: #9F3541;
+  --wz-blue: #7D91A7;
+  --wz-cream: #FFF9EE;
+  --wz-paper: #FFFDF8;
+  --wz-white: #FFFFFF;
+  --wz-soft-rose: #FCE8E9;
+  --wz-ink: #29394E;
+  --wz-muted: #536274;
+}
