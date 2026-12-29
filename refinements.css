@@ -409,7 +409,31 @@ footer .footer-brand .brand{width:100%;margin:0}
 #navigation .mobile-start{display:none}
 @media(min-width:931px){
   #navigation a:is([href="#examples"],[href="#faqs"]){display:none}
-  .bar{gap:clamp(18px,2.4vw,40px)}
+  .bar{--brand-gap:clamp(18px,2.4vw,40px);gap:var(--brand-gap)}
+  .bar .brand{--logo-width:min(16.6vw,254px)}
+}
+@media(min-width:1001px){
+  .footer-top{--brand-gap:2em}
+  .footer-brand{--logo-width:min(18vw,228px);width:min(40vw,480px)}
+  .footer-top nav{justify-content:flex-start}
+}
+.bar .slogan,.footer-brand .slogan{position:relative;top:clamp(2px,.32vw,5px)}
+/* Include the gap before navigation when centering the slogan. */
+@media(min-width:931px){
+  .bar .brand{
+    flex-grow:1;
+    grid-template-columns:var(--logo-width) 1fr;
+    column-gap:var(--brand-gap);
+  }
+  .bar .slogan{width:var(--logo-width);justify-self:center}
+}
+@media(min-width:1001px){
+  .footer-brand{
+    flex-grow:1;
+    grid-template-columns:var(--logo-width) 1fr;
+    column-gap:var(--brand-gap);
+  }
+  .footer-brand .slogan{width:var(--logo-width);justify-self:center}
 }
 @media(max-width:930px){
   .bar .brand{width:min(53vw,420px)}
