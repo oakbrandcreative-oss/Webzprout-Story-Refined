@@ -394,3 +394,20 @@ img.cover{mask-image:none;filter:none;border-radius:clamp(16px,2.1vw,36px);box-s
  .pace-voices article:nth-child(even) .bubble:before{right:-13px}
  .pace-voices p{font-size:15px}
 }
+
+/* Keep the handwritten line with the wordmark at every menu width. */
+.bar .brand{display:grid;justify-items:center;gap:3px}
+.bar .slogan{width:85%}
+.footer-top > div{width:220px;flex-shrink:0}
+footer .brand{width:100%;margin:0 0 6px}
+footer .slogan{width:90%;margin-inline:auto}
+@media(min-width:931px){
+  :root{--header:clamp(78px,6.6vw,100px)}
+}
+@media(max-width:700px){
+  :root{--header:76px}
+  .bar .brand{width:min(44vw,178px)}
+  .bar .slogan{width:96%}
+  .footer-top > div{width:190px}
+}
+.bar .button{white-space:nowrap;flex-shrink:0}
