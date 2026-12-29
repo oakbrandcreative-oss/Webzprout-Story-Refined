@@ -395,19 +395,27 @@ img.cover{mask-image:none;filter:none;border-radius:clamp(16px,2.1vw,36px);box-s
  .pace-voices p{font-size:15px}
 }
 
-/* Keep the handwritten line with the wordmark at every menu width. */
-.bar .brand{display:grid;justify-items:center;gap:3px}
-.bar .slogan{width:85%}
-.footer-top > div{width:220px;flex-shrink:0}
-footer .brand{width:100%;margin:0 0 6px}
-footer .slogan{width:90%;margin-inline:auto}
+/* Keep both brand images side by side. */
+.bar .brand,.footer-brand{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  align-items:center;
+  gap:clamp(12px,1.8vw,32px);
+  width:min(35vw,540px);
+  flex-shrink:0;
+}
+footer .footer-brand .brand{width:100%;margin:0}
+.footer-brand{width:min(100%,480px)}
+#navigation .mobile-start{display:none}
 @media(min-width:931px){
-  :root{--header:clamp(78px,6.6vw,100px)}
+  #navigation a:is([href="#examples"],[href="#faqs"]){display:none}
+  .bar{gap:clamp(18px,2.4vw,40px)}
 }
-@media(max-width:700px){
-  :root{--header:76px}
-  .bar .brand{width:min(44vw,178px)}
-  .bar .slogan{width:96%}
-  .footer-top > div{width:190px}
+@media(max-width:930px){
+  .bar .brand{width:min(53vw,420px)}
 }
-.bar .button{white-space:nowrap;flex-shrink:0}
+@media(max-width:600px){
+  .bar .brand{width:calc(100% - 44px);max-width:430px}
+  .bar > .button{display:none}
+  #navigation .mobile-start{display:block}
+}
